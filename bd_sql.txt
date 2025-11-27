@@ -1,0 +1,47 @@
+-- Crear Base de Datos
+CREATE DATABASE IF NOT EXISTS asistencia_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_general_ci;
+
+USE asistencia_db;
+
+-- ==============================
+-- TABLA: usuarios
+-- ==============================
+CREATE TABLE usuarios (
+    id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+    nombre_usuario VARCHAR(100) NOT NULL,
+    apellido_usuario VARCHAR(100) NOT NULL,
+    login VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    estados TINYINT(1) NOT NULL DEFAULT 1
+);
+
+-- Insert usuario administrador ejemplo
+INSERT INTO usuarios (nombre_usuario, apellido_usuario, login, password, estados)
+VALUES ('Admin', 'Principal', 'admin', '123456', 1);
+
+
+-- ==============================
+-- TABLA: alumnos
+-- ==============================
+CREATE TABLE alumnos (
+    id_alumno INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100) NOT NULL,
+    apellido VARCHAR(100) NOT NULL,
+    documento_numero VARCHAR(50),
+    telefono VARCHAR(20),
+    codigo VARCHAR(100) NOT NULL UNIQUE
+);
+
+
+-- ==============================
+-- TABLA: asistencias
+-- ==============================
+CREATE TABLE asistencias (
+    id_asistencia INT AUTO_INCREMENT PRIMARY KEY,
+    id_alumno INT NOT NULL,
+    fecha DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    
+    FOREIGN KEY (id_alumno) REFERENCES alumnos(id_alumno)
+);
