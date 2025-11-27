@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36602.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tra5", "tra5.csproj", "{A2F5EC43-8822-4564-980C-3D449EB249B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2F5EC43-8822-4564-980C-3D449EB249B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2F5EC43-8822-4564-980C-3D449EB249B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2F5EC43-8822-4564-980C-3D449EB249B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2F5EC43-8822-4564-980C-3D449EB249B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3652664D-F8C9-4E95-819C-E383854010A7}
+	EndGlobalSection
+EndGlobal
